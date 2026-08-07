@@ -1,0 +1,19 @@
+{
+  "wheel_id": 158,
+  "structure": "umbrella",
+  "slug": "westernsydneyhomeloanbroker-150",
+  "project": "first-home-buyer-western-sydney-3c6e5890467c52a2057fa035e423b8b",
+  "parent_t1_ref": "westernsydneyhomeloanbroker-001",
+  "node_role": "buffer",
+  "money_target": "westernsydneyhomeloanbroker.com.au",
+  "primary_kw": "first home buyer western sydney",
+  "intended_url": "http://first-home-buyer-western-sydney-3c6e5890467c52a2057fa035e423b8b.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "writeback_nonce": "bfbf3c4d7311629a",
+  "links": [
+    {
+      "target_url": "https://first-home-buyer-western-sydney-guide.vercel.app/",
+      "anchor": "first home buyer western sydney",
+      "rel": "follow"
+    }
+  ]
+}
